@@ -1,0 +1,201 @@
+id_pedido,data,cliente,produto,categoria,quantidade,preco_unitario,desconto_pct,preco_total,forma_pagamento,status,regiao
+PED0017,2024-01-01,Diego Martins,Teclado Mecânico,Periféricos,5,341.51,10,1536.8,Pix,Cancelado,Sudeste
+PED0051,2024-01-01,Juliana Rocha,Monitor 24',Eletrônicos,3,1093.32,5,3115.96,Boleto,Concluído,Centro-Oeste
+PED0138,2024-01-02,Mariana Costa,Monitor 24',Eletrônicos,3,1312.31,10,3543.24,Boleto,Concluído,Norte
+PED0041,2024-01-02,Rafael Oliveira,Mouse Logitech,Periféricos,4,166.1,0,664.4,Boleto,Concluído,Sul
+PED0042,2024-01-05,Carlos Souza,HD Externo 1TB,Armazenamento,5,376.75,10,1695.38,Cartão de Crédito,Concluído,Norte
+PED0028,2024-01-08,Carlos Souza,Mouse Logitech,Periféricos,1,159.46,10,143.51,Boleto,Concluído,Centro-Oeste
+PED0087,2024-01-08,Juliana Rocha,Headset Gamer,Periféricos,2,445.6,0,891.2,Boleto,Concluído,Sudeste
+PED0129,2024-01-08,Mariana Costa,Webcam HD,Periféricos,5,277.6,5,1318.6,Cartão de Crédito,Cancelado,Nordeste
+PED0194,2024-01-09,Rafael Oliveira,Notebook Dell,Eletrônicos,4,4008.41,0,16033.64,Cartão de Crédito,Concluído,Sul
+PED0123,2024-01-12,Patrícia Mendes,Suporte Notebook,Acessórios,3,137.78,0,413.34,Pix,Concluído,Norte
+PED0197,2024-01-22,Rafael Oliveira,Notebook Dell,Eletrônicos,3,3326.39,0,9979.17,Pix,Pendente,Centro-Oeste
+PED0161,2024-01-22,Patrícia Mendes,Cadeira Ergonômica,Móveis,1,1798.68,15,1528.88,Cartão de Crédito,Cancelado,Sudeste
+PED0158,2024-01-24,João Pereira,Suporte Notebook,Acessórios,4,123.81,0,495.24,Cartão de Débito,Pendente,Sudeste
+PED0169,2024-01-30,Rafael Oliveira,Mouse Logitech,Periféricos,3,152.32,0,456.96,Pix,Concluído,Sudeste
+PED0029,2024-01-31,Fernanda Lima,HD Externo 1TB,Armazenamento,4,333.7,5,1268.06,Cartão de Débito,Concluído,Centro-Oeste
+PED0031,2024-02-01,Rafael Oliveira,Monitor 24',Eletrônicos,1,1253.75,10,1128.38,Cartão de Crédito,Concluído,Norte
+PED0142,2024-02-01,Bruno Alves,Impressora HP,Eletrônicos,3,913.06,0,2739.18,Cartão de Débito,Cancelado,Sudeste
+PED0137,2024-02-05,Juliana Rocha,Monitor 24',Eletrônicos,2,1316.09,0,2632.18,Boleto,Pendente,Sul
+PED0095,2024-02-06,João Pereira,Headset Gamer,Periféricos,3,484.09,5,1379.66,Pix,Pendente,Sul
+PED0178,2024-02-09,Mariana Costa,Monitor 24',Eletrônicos,2,1379.99,0,2759.98,Cartão de Crédito,Pendente,Norte
+PED0164,2024-02-10,Patrícia Mendes,Monitor 24',Eletrônicos,4,1256.66,10,4523.98,Pix,Concluído,Sul
+PED0136,2024-02-16,João Pereira,Headset Gamer,Periféricos,2,513.92,5,976.45,Cartão de Crédito,Concluído,Nordeste
+PED0135,2024-02-20,Rafael Oliveira,HD Externo 1TB,Armazenamento,4,398.17,0,1592.68,Pix,Concluído,Centro-Oeste
+PED0145,2024-02-20,Carlos Souza,Headset Gamer,Periféricos,4,461.87,5,1755.11,Boleto,Cancelado,Centro-Oeste
+PED0007,2024-02-21,Patrícia Mendes,Monitor 24',Eletrônicos,3,1375.57,0,4126.71,Pix,Cancelado,Nordeste
+PED0113,2024-02-21,Bruno Alves,Teclado Mecânico,Periféricos,5,342.4,0,1712.0,Cartão de Crédito,Pendente,Centro-Oeste
+PED0036,2024-02-21,Carlos Souza,Notebook Dell,Eletrônicos,4,3693.51,10,13296.64,Boleto,Pendente,Nordeste
+PED0004,2024-02-22,Carlos Souza,Headset Gamer,Periféricos,2,429.22,0,858.44,Cartão de Débito,Concluído,Nordeste
+PED0122,2024-02-24,João Pereira,Headset Gamer,Periféricos,2,517.43,5,983.12,Cartão de Débito,Pendente,Nordeste
+PED0026,2024-02-25,João Pereira,Mouse Logitech,Periféricos,1,150.1,0,150.1,Boleto,Concluído,Norte
+PED0013,2024-02-26,Fernanda Lima,Teclado Mecânico,Periféricos,5,307.01,0,1535.05,Boleto,Cancelado,Norte
+PED0165,2024-02-28,Juliana Rocha,Cadeira Ergonômica,Móveis,2,1654.37,15,2812.43,Boleto,Concluído,Nordeste
+PED0073,2024-02-28,Fernanda Lima,Cadeira Ergonômica,Móveis,2,1892.65,15,3217.51,Pix,Concluído,Norte
+PED0157,2024-02-28,Rafael Oliveira,Webcam HD,Periféricos,3,267.09,10,721.14,Cartão de Débito,Concluído,Nordeste
+PED0128,2024-02-28,Bruno Alves,HD Externo 1TB,Armazenamento,3,380.32,0,1140.96,Cartão de Crédito,Concluído,Sul
+PED0021,2024-03-02,João Pereira,Cadeira Ergonômica,Móveis,4,2024.83,5,7694.35,Boleto,Concluído,Nordeste
+PED0075,2024-03-02,Diego Martins,Mouse Logitech,Periféricos,3,166.89,10,450.6,Cartão de Crédito,Concluído,Norte
+PED0052,2024-03-04,Mariana Costa,Mouse Logitech,Periféricos,3,158.37,15,403.84,Pix,Cancelado,Nordeste
+PED0019,2024-03-05,Fernanda Lima,Mouse Logitech,Periféricos,4,165.6,10,596.16,Cartão de Débito,Pendente,Sul
+PED0140,2024-03-05,Patrícia Mendes,Cadeira Ergonômica,Móveis,1,1698.41,0,1698.41,Cartão de Crédito,Concluído,Centro-Oeste
+PED0160,2024-03-07,Patrícia Mendes,Notebook Dell,Eletrônicos,4,3803.64,0,15214.56,Boleto,Pendente,Norte
+PED0139,2024-03-08,Ana Silva,Headset Gamer,Periféricos,2,417.37,0,834.74,Pix,Concluído,Norte
+PED0126,2024-03-08,Carlos Souza,HD Externo 1TB,Armazenamento,1,365.71,15,310.85,Pix,Concluído,Centro-Oeste
+PED0179,2024-03-08,Diego Martins,Impressora HP,Eletrônicos,1,958.93,10,863.04,Cartão de Débito,Concluído,Sul
+PED0195,2024-03-09,Ana Silva,Mouse Logitech,Periféricos,5,162.57,0,812.85,Pix,Pendente,Nordeste
+PED0159,2024-03-11,Mariana Costa,Notebook Dell,Eletrônicos,2,3413.74,0,6827.48,Pix,Concluído,Sudeste
+PED0175,2024-03-13,Rafael Oliveira,Teclado Mecânico,Periféricos,3,276.11,15,704.08,Pix,Cancelado,Sul
+PED0153,2024-03-14,Diego Martins,Headset Gamer,Periféricos,3,444.49,0,1333.47,Cartão de Débito,Concluído,Sul
+PED0096,2024-03-17,Mariana Costa,Webcam HD,Periféricos,1,290.12,15,246.6,Boleto,Concluído,Sudeste
+PED0171,2024-03-18,Ana Silva,Monitor 24',Eletrônicos,3,1261.5,10,3406.05,Cartão de Débito,Concluído,Nordeste
+PED0114,2024-03-20,Carlos Souza,Notebook Dell,Eletrônicos,2,3508.73,15,5964.84,Cartão de Débito,Concluído,Nordeste
+PED0093,2024-03-21,João Pereira,Monitor 24',Eletrônicos,2,1159.39,0,2318.78,Boleto,Pendente,Sudeste
+PED0032,2024-03-21,Ana Silva,HD Externo 1TB,Armazenamento,5,395.45,10,1779.53,Cartão de Crédito,Concluído,Sudeste
+PED0015,2024-03-21,Bruno Alves,Headset Gamer,Periféricos,3,417.55,5,1190.02,Cartão de Crédito,Concluído,Norte
+PED0045,2024-03-24,Fernanda Lima,Suporte Notebook,Acessórios,2,135.77,0,271.54,Cartão de Débito,Concluído,Sul
+PED0049,2024-04-01,Diego Martins,Notebook Dell,Eletrônicos,1,3917.41,0,3917.41,Pix,Concluído,Sudeste
+PED0089,2024-04-04,Ana Silva,Headset Gamer,Periféricos,4,458.86,0,1835.44,Pix,Cancelado,Sudeste
+PED0111,2024-04-06,João Pereira,Impressora HP,Eletrônicos,4,912.45,0,3649.8,Cartão de Débito,Concluído,Centro-Oeste
+PED0198,2024-04-07,Mariana Costa,Impressora HP,Eletrônicos,4,867.0,15,2947.8,Pix,Concluído,Nordeste
+PED0085,2024-04-08,Rafael Oliveira,Headset Gamer,Periféricos,3,430.94,15,1098.9,Cartão de Crédito,Pendente,Sul
+PED0166,2024-04-11,Fernanda Lima,Teclado Mecânico,Periféricos,2,277.71,0,555.42,Boleto,Concluído,Sul
+PED0150,2024-04-18,Fernanda Lima,Headset Gamer,Periféricos,3,416.66,10,1124.98,Cartão de Débito,Concluído,Sudeste
+PED0020,2024-04-18,Juliana Rocha,Headset Gamer,Periféricos,5,503.15,5,2389.96,Boleto,Concluído,Centro-Oeste
+PED0002,2024-04-21,João Pereira,Suporte Notebook,Acessórios,4,108.95,0,435.8,Cartão de Crédito,Pendente,Sul
+PED0022,2024-04-22,Ana Silva,Notebook Dell,Eletrônicos,5,3634.68,10,16356.06,Cartão de Crédito,Concluído,Sul
+PED0131,2024-04-23,Carlos Souza,Suporte Notebook,Acessórios,5,117.84,10,530.28,Cartão de Débito,Concluído,Centro-Oeste
+PED0001,2024-04-24,Fernanda Lima,Mouse Logitech,Periféricos,1,162.81,0,162.81,Cartão de Crédito,Pendente,Sudeste
+PED0124,2024-04-27,Diego Martins,Notebook Dell,Eletrônicos,5,3802.03,0,19010.15,Pix,Concluído,Sul
+PED0018,2024-05-02,Ana Silva,Mouse Logitech,Periféricos,3,167.95,0,503.85,Boleto,Pendente,Sudeste
+PED0118,2024-05-05,Juliana Rocha,Headset Gamer,Periféricos,3,447.17,0,1341.51,Cartão de Débito,Pendente,Sul
+PED0172,2024-05-06,Bruno Alves,Mouse Logitech,Periféricos,5,159.23,0,796.15,Cartão de Débito,Pendente,Norte
+PED0046,2024-05-07,Mariana Costa,Cadeira Ergonômica,Móveis,4,1981.01,15,6735.43,Boleto,Concluído,Centro-Oeste
+PED0070,2024-05-09,Carlos Souza,Cadeira Ergonômica,Móveis,4,1745.22,5,6631.84,Cartão de Débito,Concluído,Norte
+PED0120,2024-05-10,Ana Silva,Monitor 24',Eletrônicos,4,1271.37,5,4831.21,Cartão de Débito,Concluído,Norte
+PED0040,2024-05-15,Juliana Rocha,Monitor 24',Eletrônicos,3,1141.08,15,2909.75,Cartão de Débito,Concluído,Sudeste
+PED0109,2024-05-16,Ana Silva,Webcam HD,Periféricos,3,317.4,10,856.98,Pix,Concluído,Norte
+PED0200,2024-05-16,Carlos Souza,HD Externo 1TB,Armazenamento,4,347.14,10,1249.7,Cartão de Débito,Concluído,Centro-Oeste
+PED0008,2024-05-16,Carlos Souza,Teclado Mecânico,Periféricos,3,296.65,15,756.46,Boleto,Pendente,Sul
+PED0010,2024-05-17,Carlos Souza,Monitor 24',Eletrônicos,1,1321.51,5,1255.43,Boleto,Pendente,Nordeste
+PED0048,2024-05-22,Rafael Oliveira,Monitor 24',Eletrônicos,4,1178.48,0,4713.92,Cartão de Débito,Pendente,Nordeste
+PED0079,2024-05-22,Bruno Alves,Cadeira Ergonômica,Móveis,2,1993.83,0,3987.66,Boleto,Cancelado,Norte
+PED0003,2024-05-22,Ana Silva,Impressora HP,Eletrônicos,4,859.6,10,3094.56,Boleto,Cancelado,Nordeste
+PED0097,2024-05-27,Bruno Alves,Teclado Mecânico,Periféricos,3,314.63,10,849.5,Cartão de Crédito,Cancelado,Nordeste
+PED0016,2024-06-01,Juliana Rocha,Teclado Mecânico,Periféricos,5,338.45,15,1438.41,Boleto,Concluído,Nordeste
+PED0117,2024-06-02,Ana Silva,Mouse Logitech,Periféricos,1,151.64,15,128.89,Cartão de Crédito,Concluído,Sudeste
+PED0054,2024-06-04,Mariana Costa,Headset Gamer,Periféricos,4,466.64,0,1866.56,Boleto,Cancelado,Norte
+PED0168,2024-06-04,Mariana Costa,HD Externo 1TB,Armazenamento,1,356.03,15,302.63,Cartão de Crédito,Concluído,Norte
+PED0132,2024-06-04,Bruno Alves,Mouse Logitech,Periféricos,2,136.7,0,273.4,Cartão de Crédito,Concluído,Sul
+PED0177,2024-06-07,Fernanda Lima,Webcam HD,Periféricos,5,277.33,0,1386.65,Boleto,Concluído,Centro-Oeste
+PED0143,2024-06-13,Diego Martins,HD Externo 1TB,Armazenamento,4,321.43,0,1285.72,Boleto,Concluído,Sul
+PED0080,2024-06-15,Fernanda Lima,Suporte Notebook,Acessórios,4,118.09,5,448.74,Cartão de Débito,Concluído,Nordeste
+PED0101,2024-06-19,Rafael Oliveira,HD Externo 1TB,Armazenamento,1,356.13,5,338.32,Cartão de Crédito,Concluído,Nordeste
+PED0056,2024-06-20,Carlos Souza,Headset Gamer,Periféricos,5,479.68,10,2158.56,Boleto,Concluído,Sul
+PED0067,2024-06-21,Patrícia Mendes,Headset Gamer,Periféricos,4,459.63,5,1746.59,Boleto,Cancelado,Sul
+PED0076,2024-06-23,Ana Silva,Webcam HD,Periféricos,3,256.83,15,654.92,Cartão de Débito,Cancelado,Sudeste
+PED0047,2024-06-28,Mariana Costa,Notebook Dell,Eletrônicos,4,3344.63,5,12709.59,Boleto,Concluído,Sudeste
+PED0025,2024-06-30,Patrícia Mendes,Monitor 24',Eletrônicos,1,1109.08,5,1053.63,Cartão de Débito,Cancelado,Sudeste
+PED0149,2024-06-30,Patrícia Mendes,Impressora HP,Eletrônicos,3,960.75,5,2738.14,Cartão de Crédito,Concluído,Norte
+PED0006,2024-07-04,Diego Martins,Impressora HP,Eletrônicos,3,996.62,10,2690.87,Boleto,Concluído,Sudeste
+PED0127,2024-07-06,Juliana Rocha,Teclado Mecânico,Periféricos,2,279.91,10,503.84,Pix,Concluído,Nordeste
+PED0037,2024-07-08,Mariana Costa,Teclado Mecânico,Periféricos,3,336.06,0,1008.18,Boleto,Cancelado,Norte
+PED0130,2024-07-09,Carlos Souza,Headset Gamer,Periféricos,5,447.87,15,1903.45,Boleto,Cancelado,Sudeste
+PED0148,2024-07-09,Fernanda Lima,Mouse Logitech,Periféricos,4,138.62,15,471.31,Cartão de Crédito,Pendente,Norte
+PED0186,2024-07-10,João Pereira,Notebook Dell,Eletrônicos,4,3196.6,10,11507.76,Cartão de Débito,Concluído,Nordeste
+PED0154,2024-07-11,Patrícia Mendes,Notebook Dell,Eletrônicos,1,3802.85,0,3802.85,Cartão de Débito,Concluído,Sul
+PED0069,2024-07-13,Rafael Oliveira,Teclado Mecânico,Periféricos,4,283.63,0,1134.52,Boleto,Cancelado,Nordeste
+PED0112,2024-07-14,Patrícia Mendes,Notebook Dell,Eletrônicos,3,3801.62,15,9694.13,Boleto,Cancelado,Sudeste
+PED0108,2024-07-15,João Pereira,HD Externo 1TB,Armazenamento,2,354.97,0,709.94,Boleto,Concluído,Nordeste
+PED0173,2024-07-17,Patrícia Mendes,Suporte Notebook,Acessórios,2,118.92,0,237.84,Pix,Pendente,Sudeste
+PED0066,2024-07-18,Patrícia Mendes,HD Externo 1TB,Armazenamento,1,397.49,0,397.49,Boleto,Cancelado,Sul
+PED0065,2024-07-18,Diego Martins,Webcam HD,Periféricos,1,266.48,5,253.16,Cartão de Crédito,Pendente,Centro-Oeste
+PED0074,2024-07-22,João Pereira,Notebook Dell,Eletrônicos,3,3653.82,5,10413.39,Cartão de Crédito,Pendente,Sul
+PED0199,2024-07-23,Bruno Alves,Headset Gamer,Periféricos,1,494.93,5,470.18,Cartão de Débito,Concluído,Sul
+PED0146,2024-07-23,Patrícia Mendes,Monitor 24',Eletrônicos,4,1181.68,5,4490.38,Cartão de Crédito,Concluído,Centro-Oeste
+PED0033,2024-07-25,Carlos Souza,Suporte Notebook,Acessórios,1,128.26,0,128.26,Boleto,Pendente,Norte
+PED0134,2024-07-27,Mariana Costa,Webcam HD,Periféricos,1,310.36,10,279.32,Cartão de Crédito,Concluído,Sul
+PED0064,2024-07-31,Patrícia Mendes,Webcam HD,Periféricos,2,301.45,0,602.9,Pix,Pendente,Centro-Oeste
+PED0190,2024-08-02,Diego Martins,Monitor 24',Eletrônicos,3,1116.55,0,3349.65,Cartão de Débito,Concluído,Sudeste
+PED0053,2024-08-03,Patrícia Mendes,Webcam HD,Periféricos,3,290.81,0,872.43,Boleto,Pendente,Norte
+PED0012,2024-08-07,Diego Martins,Impressora HP,Eletrônicos,5,869.12,10,3911.04,Cartão de Débito,Concluído,Sul
+PED0092,2024-08-07,Mariana Costa,HD Externo 1TB,Armazenamento,4,341.02,10,1227.67,Cartão de Crédito,Pendente,Sudeste
+PED0043,2024-08-08,Fernanda Lima,Notebook Dell,Eletrônicos,3,3659.7,0,10979.1,Cartão de Crédito,Concluído,Nordeste
+PED0050,2024-08-11,Diego Martins,Suporte Notebook,Acessórios,4,118.37,0,473.48,Cartão de Crédito,Cancelado,Norte
+PED0185,2024-08-11,Carlos Souza,Headset Gamer,Periféricos,4,506.85,0,2027.4,Boleto,Cancelado,Nordeste
+PED0180,2024-08-12,Ana Silva,Teclado Mecânico,Periféricos,5,330.68,0,1653.4,Cartão de Débito,Concluído,Sul
+PED0098,2024-08-12,Carlos Souza,Webcam HD,Periféricos,3,287.03,5,818.04,Cartão de Crédito,Cancelado,Nordeste
+PED0182,2024-08-13,Bruno Alves,Monitor 24',Eletrônicos,3,1283.49,10,3465.42,Pix,Cancelado,Norte
+PED0156,2024-08-14,Patrícia Mendes,Suporte Notebook,Acessórios,1,128.22,0,128.22,Cartão de Débito,Pendente,Centro-Oeste
+PED0100,2024-08-14,Mariana Costa,Notebook Dell,Eletrônicos,2,3561.69,15,6054.87,Boleto,Pendente,Centro-Oeste
+PED0061,2024-08-16,Fernanda Lima,Impressora HP,Eletrônicos,4,996.88,10,3588.77,Cartão de Débito,Cancelado,Nordeste
+PED0181,2024-08-17,João Pereira,HD Externo 1TB,Armazenamento,5,339.93,15,1444.7,Boleto,Concluído,Centro-Oeste
+PED0167,2024-08-17,Diego Martins,HD Externo 1TB,Armazenamento,4,381.01,10,1371.64,Pix,Concluído,Sul
+PED0141,2024-08-19,Juliana Rocha,HD Externo 1TB,Armazenamento,3,359.91,0,1079.73,Boleto,Pendente,Sudeste
+PED0011,2024-08-22,Fernanda Lima,Monitor 24',Eletrônicos,4,1198.69,15,4075.55,Pix,Concluído,Sul
+PED0005,2024-08-23,Juliana Rocha,Cadeira Ergonômica,Móveis,5,1739.03,0,8695.15,Cartão de Crédito,Cancelado,Sudeste
+PED0163,2024-08-23,Rafael Oliveira,Notebook Dell,Eletrônicos,3,3300.39,10,8911.05,Cartão de Crédito,Cancelado,Sudeste
+PED0027,2024-08-24,João Pereira,HD Externo 1TB,Armazenamento,2,351.91,0,703.82,Cartão de Crédito,Cancelado,Norte
+PED0072,2024-08-30,Carlos Souza,Notebook Dell,Eletrônicos,5,3283.33,0,16416.65,Boleto,Cancelado,Nordeste
+PED0057,2024-08-31,Diego Martins,Monitor 24',Eletrônicos,2,1087.33,0,2174.66,Cartão de Crédito,Cancelado,Centro-Oeste
+PED0078,2024-09-04,Bruno Alves,Headset Gamer,Periféricos,5,495.92,10,2231.64,Cartão de Débito,Pendente,Nordeste
+PED0062,2024-09-05,João Pereira,Monitor 24',Eletrônicos,3,1309.74,10,3536.3,Pix,Cancelado,Sudeste
+PED0058,2024-09-10,Patrícia Mendes,Suporte Notebook,Acessórios,2,129.55,5,246.15,Boleto,Concluído,Sudeste
+PED0107,2024-09-12,Mariana Costa,HD Externo 1TB,Armazenamento,1,371.67,0,371.67,Pix,Cancelado,Centro-Oeste
+PED0193,2024-09-16,Juliana Rocha,Cadeira Ergonômica,Móveis,1,2049.03,10,1844.13,Cartão de Crédito,Cancelado,Centro-Oeste
+PED0191,2024-09-20,Diego Martins,HD Externo 1TB,Armazenamento,5,361.9,15,1538.08,Boleto,Concluído,Nordeste
+PED0023,2024-09-20,João Pereira,Mouse Logitech,Periféricos,1,167.24,0,167.24,Pix,Cancelado,Sul
+PED0103,2024-09-20,Ana Silva,Headset Gamer,Periféricos,3,418.04,5,1191.41,Cartão de Débito,Cancelado,Sudeste
+PED0184,2024-09-21,Carlos Souza,Cadeira Ergonômica,Móveis,5,2040.43,15,8671.83,Pix,Concluído,Sul
+PED0059,2024-09-22,Bruno Alves,Mouse Logitech,Periféricos,4,143.21,15,486.91,Cartão de Crédito,Pendente,Sul
+PED0014,2024-09-27,Mariana Costa,Mouse Logitech,Periféricos,4,149.31,5,567.38,Cartão de Crédito,Concluído,Norte
+PED0038,2024-09-27,Ana Silva,Headset Gamer,Periféricos,5,515.68,15,2191.64,Pix,Concluído,Sul
+PED0110,2024-10-02,Bruno Alves,Suporte Notebook,Acessórios,4,133.96,5,509.05,Pix,Concluído,Norte
+PED0063,2024-10-03,Carlos Souza,Headset Gamer,Periféricos,2,435.57,0,871.14,Boleto,Concluído,Sul
+PED0189,2024-10-07,Diego Martins,Mouse Logitech,Periféricos,1,144.6,0,144.6,Cartão de Débito,Concluído,Nordeste
+PED0084,2024-10-08,Rafael Oliveira,HD Externo 1TB,Armazenamento,5,361.46,5,1716.93,Pix,Cancelado,Nordeste
+PED0102,2024-10-08,Ana Silva,Webcam HD,Periféricos,4,272.18,5,1034.28,Cartão de Débito,Concluído,Nordeste
+PED0106,2024-10-09,Patrícia Mendes,Monitor 24',Eletrônicos,2,1173.23,0,2346.46,Cartão de Crédito,Concluído,Sudeste
+PED0039,2024-10-10,Fernanda Lima,Headset Gamer,Periféricos,1,505.09,15,429.33,Pix,Concluído,Norte
+PED0082,2024-10-11,João Pereira,Mouse Logitech,Periféricos,2,162.0,5,307.8,Cartão de Débito,Cancelado,Centro-Oeste
+PED0030,2024-10-11,Bruno Alves,Headset Gamer,Periféricos,4,437.09,15,1486.11,Boleto,Concluído,Nordeste
+PED0091,2024-10-12,Patrícia Mendes,Headset Gamer,Periféricos,1,516.82,0,516.82,Boleto,Pendente,Centro-Oeste
+PED0192,2024-10-19,Patrícia Mendes,Webcam HD,Periféricos,1,295.04,0,295.04,Boleto,Concluído,Norte
+PED0151,2024-10-20,João Pereira,Cadeira Ergonômica,Móveis,5,1785.4,0,8927.0,Cartão de Débito,Pendente,Norte
+PED0024,2024-10-22,Bruno Alves,Impressora HP,Eletrônicos,2,972.75,10,1750.95,Boleto,Cancelado,Centro-Oeste
+PED0170,2024-10-24,Juliana Rocha,Suporte Notebook,Acessórios,5,123.21,5,585.25,Cartão de Crédito,Cancelado,Norte
+PED0034,2024-10-25,Diego Martins,Notebook Dell,Eletrônicos,5,3221.74,15,13692.39,Pix,Concluído,Sul
+PED0121,2024-10-27,Mariana Costa,Teclado Mecânico,Periféricos,1,303.13,0,303.13,Cartão de Débito,Concluído,Centro-Oeste
+PED0086,2024-10-28,Juliana Rocha,Monitor 24',Eletrônicos,2,1301.58,0,2603.16,Pix,Concluído,Sul
+PED0068,2024-10-30,Diego Martins,Suporte Notebook,Acessórios,5,108.81,5,516.85,Cartão de Crédito,Concluído,Centro-Oeste
+PED0094,2024-10-31,Bruno Alves,Teclado Mecânico,Periféricos,1,300.64,15,255.54,Pix,Concluído,Sul
+PED0155,2024-11-01,Carlos Souza,Cadeira Ergonômica,Móveis,3,1944.72,10,5250.74,Cartão de Crédito,Concluído,Sul
+PED0183,2024-11-05,Fernanda Lima,Impressora HP,Eletrônicos,4,1027.41,0,4109.64,Pix,Concluído,Centro-Oeste
+PED0119,2024-11-13,João Pereira,Teclado Mecânico,Periféricos,2,275.92,5,524.25,Cartão de Débito,Pendente,Sul
+PED0104,2024-11-16,Bruno Alves,Monitor 24',Eletrônicos,5,1188.53,5,5645.52,Cartão de Crédito,Concluído,Nordeste
+PED0090,2024-11-18,Ana Silva,Mouse Logitech,Periféricos,4,153.44,10,552.38,Boleto,Concluído,Norte
+PED0196,2024-11-19,Fernanda Lima,Teclado Mecânico,Periféricos,4,343.56,5,1305.53,Boleto,Concluído,Centro-Oeste
+PED0116,2024-11-19,Mariana Costa,Impressora HP,Eletrônicos,1,948.93,0,948.93,Boleto,Concluído,Centro-Oeste
+PED0088,2024-11-22,Bruno Alves,Notebook Dell,Eletrônicos,5,3405.62,0,17028.1,Cartão de Crédito,Concluído,Norte
+PED0176,2024-11-25,Rafael Oliveira,Suporte Notebook,Acessórios,1,117.29,5,111.43,Boleto,Pendente,Sudeste
+PED0187,2024-11-28,Rafael Oliveira,Monitor 24',Eletrônicos,1,1175.61,0,1175.61,Boleto,Concluído,Sudeste
+PED0071,2024-11-29,Ana Silva,Notebook Dell,Eletrônicos,3,3346.19,0,10038.57,Cartão de Crédito,Concluído,Sul
+PED0125,2024-12-03,Fernanda Lima,Suporte Notebook,Acessórios,3,128.33,15,327.24,Cartão de Crédito,Concluído,Nordeste
+PED0060,2024-12-07,Juliana Rocha,Mouse Logitech,Periféricos,4,140.0,5,532.0,Pix,Cancelado,Norte
+PED0044,2024-12-07,Carlos Souza,Notebook Dell,Eletrônicos,3,3333.82,0,10001.46,Pix,Pendente,Centro-Oeste
+PED0133,2024-12-09,Juliana Rocha,Impressora HP,Eletrônicos,2,897.45,0,1794.9,Cartão de Débito,Pendente,Sul
+PED0035,2024-12-09,Mariana Costa,Cadeira Ergonômica,Móveis,2,1739.53,0,3479.06,Cartão de Débito,Concluído,Sudeste
+PED0099,2024-12-11,Diego Martins,Suporte Notebook,Acessórios,3,108.78,0,326.34,Cartão de Crédito,Concluído,Norte
+PED0115,2024-12-11,Juliana Rocha,Suporte Notebook,Acessórios,4,127.5,0,510.0,Cartão de Débito,Concluído,Centro-Oeste
+PED0055,2024-12-11,João Pereira,Suporte Notebook,Acessórios,3,121.95,5,347.56,Cartão de Débito,Concluído,Sudeste
+PED0174,2024-12-13,Patrícia Mendes,Cadeira Ergonômica,Móveis,1,1768.36,10,1591.52,Pix,Concluído,Norte
+PED0147,2024-12-17,Bruno Alves,Cadeira Ergonômica,Móveis,3,1788.44,0,5365.32,Cartão de Crédito,Concluído,Sudeste
+PED0009,2024-12-18,Juliana Rocha,Teclado Mecânico,Periféricos,4,298.46,15,1014.76,Boleto,Concluído,Sudeste
+PED0083,2024-12-20,João Pereira,Notebook Dell,Eletrônicos,1,3407.46,5,3237.09,Pix,Pendente,Nordeste
+PED0152,2024-12-21,Mariana Costa,Suporte Notebook,Acessórios,5,108.79,15,462.36,Cartão de Crédito,Concluído,Nordeste
+PED0105,2024-12-23,Bruno Alves,Impressora HP,Eletrônicos,2,1018.73,5,1935.59,Cartão de Crédito,Concluído,Norte
+PED0081,2024-12-25,Mariana Costa,Headset Gamer,Periféricos,3,436.46,10,1178.44,Cartão de Crédito,Pendente,Sul
+PED0188,2024-12-27,Bruno Alves,Headset Gamer,Periféricos,4,483.31,0,1933.24,Cartão de Débito,Pendente,Sudeste
+PED0077,2024-12-28,Fernanda Lima,Webcam HD,Periféricos,3,296.49,5,845.0,Cartão de Débito,Concluído,Norte
+PED0162,2024-12-29,Patrícia Mendes,Cadeira Ergonômica,Móveis,5,1813.18,5,8612.6,Pix,Concluído,Centro-Oeste
+PED0144,2024-12-30,Rafael Oliveira,Headset Gamer,Periféricos,5,476.22,10,2142.99,Cartão de Débito,Pendente,Norte

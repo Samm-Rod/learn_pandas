@@ -1,0 +1,44 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="HtmlUnknownAttribute" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="myValues">
+        <value>
+          <list size="4">
+            <item index="0" class="java.lang.String" itemvalue="webkitdirectory" />
+            <item index="1" class="java.lang.String" itemvalue="directory" />
+            <item index="2" class="java.lang.String" itemvalue="action" />
+            <item index="3" class="java.lang.String" itemvalue="enctype" />
+          </list>
+        </value>
+      </option>
+      <option name="myCustomValuesEnabled" value="true" />
+    </inspection_tool>
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="booktype" />
+          <option value="Flask" />
+          <option value="Flask-Migrate" />
+          <option value="Flask-SQLAlchemy" />
+          <option value="gunicorn" />
+          <option value="psycopg2-binary" />
+          <option value="celery" />
+          <option value="redis" />
+          <option value="werkzeug" />
+          <option value="sqlalchemy" />
+          <option value="python-dotenv" />
+          <option value="flower" />
+          <option value="gevent" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyUnresolvedReferencesInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredIdentifiers">
+        <list>
+          <option value="celery_app.make_celery.*" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
